@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mental Health Signal | Student Wellness</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <p class="eyebrow">STUDENT WELLNESS ANALYTICS</p>
+      <h1>Mental Health Signal</h1>
+      <p class="intro">Explore how daily habits and digital routines relate to a demo wellness score.</p>
+    </header>
+
+    <form id="wellness-form">
+      <section class="card">
+        <h2>01 · Profile</h2>
+        <div class="grid">
+          <label>Age <input name="age" type="number" min="10" max="100" value="21" required></label>
+          <label>Gender
+            <select name="gender"><option>Female</option><option>Male</option><option>Other</option><option>Prefer not to say</option></select>
+          </label>
+          <label>Country <input name="country" value="India" required></label>
+          <label>Academic level
+            <select name="academic_level"><option>Undergraduate</option><option>School</option><option>Postgraduate</option><option>Other</option></select>
+          </label>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>02 · Academic & digital habits</h2>
+        <div class="grid">
+          <label>Most-used platform
+            <select name="platform"><option>Instagram</option><option>YouTube</option><option>WhatsApp</option><option>Snapchat</option><option>Other</option></select>
+          </label>
+          <label>Primary purpose
+            <select name="purpose"><option>Education</option><option>Entertainment</option><option>Communication</option><option>News</option><option>Other</option></select>
+          </label>
+          <label>Daily screen time (hours) <input name="screen_time" type="number" min="0" max="24" step="0.1" value="5" required></label>
+          <label>Daily phone unlocks <input name="unlocks" type="number" min="0" max="2000" value="60" required></label>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>03 · Lifestyle & stress</h2>
+        <div class="grid">
+          <label>Study hours / day <input name="study_hours" type="number" min="0" max="24" step="0.1" value="5" required></label>
+          <label>Physical activity / day <input name="activity_hours" type="number" min="0" max="24" step="0.1" value="1" required></label>
+          <label>Sleep / night (hours) <input name="sleep_hours" type="number" min="0" max="24" step="0.1" value="7" required></label>
+          <label>Perceived stress
+            <select name="stress"><option>Low</option><option>Medium</option><option>High</option><option>Very High</option></select>
+          </label>
+        </div>
+        <button type="submit" id="submit-btn">Read my signal</button>
+        <p id="error" class="error" role="alert"></p>
+      </section>
+    </form>
+
+    <section class="card result" aria-live="polite">
+      <h2>Your demo score</h2>
+      <div class="score" id="score">— <small>/ 10</small></div>
+      <p id="range">Fill in the form and submit to see the estimate.</p>
+      <p class="disclaimer">Important: This educational demo uses synthetic training data. It is not a medical tool, diagnosis, or substitute for support from a qualified professional.</p>
+    </section>
+    <footer>Built as an educational machine-learning project.</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

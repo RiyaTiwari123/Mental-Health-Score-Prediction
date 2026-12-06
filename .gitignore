@@ -1,0 +1,7 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+backend/model.joblib
+.env
+.DS_Store
